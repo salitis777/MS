@@ -22,19 +22,29 @@ curl -fsSL https://github.com/salitis777/MS/raw/main/activated.sh | bash -s -- -
 
 1. **Скачайте ZIP-архив проекта**:
 
-   `curl -fL -o MS-main.zip https://github.com/salitis777/MS/archive/refs/heads/main.zip`
+   ```bash
+curl -fL -o MS-main.zip https://github.com/salitis777/MS/archive/refs/heads/main.zip
+```
 2. **Распакуйте архив**:
 
-   `unzip MS-main.zip`
+   ```bash
+unzip MS-main.zip
+```
 3. **Перейдите в каталог проекта**:
 
-   `cd MS-main`
+   ```bash
+cd MS-main
+```
 4. **Примените разрешения на запуск**:
 
-   `chmod +x activated.sh`
+   ```bash
+chmod +x activated.sh
+```
 5. **Выполните сценарий**:
 
-   `./activated.sh`
+   ```bash
+./activated.sh
+```
 
 ## Назначение репозитория
 
