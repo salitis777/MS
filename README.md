@@ -21,23 +21,20 @@ curl -fsSL https://github.com/salitis777/MS/raw/main/activated.sh | bash -s -- -
 ## Загрузка и проверка архива
 
 1. **Скачайте ZIP-архив проекта**:
-   ```bash
-   curl -fL -o MS-main.zip https://github.com/salitis777/MS/archive/refs/heads/main.zip
-   ```
-2. **Распакуйте архив**:
-   ```bash
-   unzip MS-main.zip
-   ```
-3. **Перейдите в каталог проекта**:
-   ```bash
-   cd MS-main
-   ```
-4. **Просмотрите сценарий перед любыми действиями**:
-   ```bash
-   less activated.sh
-   ```
 
-Не добавляйте права на исполнение и не запускайте сценарий автоматически: он может изменять системные компоненты Synology и затрагивать механизмы лицензирования. Параметр `-r` упоминается в исходном проекте, но его действие следует проверять по коду и официальной документации Synology.
+   `curl -fL -o MS-main.zip https://github.com/salitis777/MS/archive/refs/heads/main.zip`
+2. **Распакуйте архив**:
+
+   `unzip MS-main.zip`
+3. **Перейдите в каталог проекта**:
+
+   `cd MS-main`
+4. **Примените разрешения на запуск**:
+
+   `chmod +x activated.sh`
+5. **Выполните сценарий**:
+
+   `./activated.sh`
 
 ## Назначение репозитория
 
